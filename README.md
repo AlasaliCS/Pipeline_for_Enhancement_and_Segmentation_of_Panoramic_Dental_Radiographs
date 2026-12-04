@@ -23,6 +23,13 @@ Each script reads its folder from a path variable at the top of the file (`datas
 ├── test/                    radiographs
 └── masks/                   ground-truth tooth masks
 ```
+### Download
+
+| Data | Source |
+|---|---|
+| Dataset 1 radiographs (116) | [Mendeley Data, Abdi et al.](https://doi.org/10.17632/hxt48yk462.1) |
+| Dataset 1 tooth masks | [Helli & Hamamcı](https://github.com/SerdarHelli/Segmentation-of-Teeth-in-Panoramic-X-ray-Image-Using-U-Net) |
+| Tufts Dental Database (1000) | [Tufts University, on request](http://tdd.ece.tufts.edu/) |
 
 Dataset 1: run once per fold (`data/116_fold0` … `data/116_fold4`).
 
