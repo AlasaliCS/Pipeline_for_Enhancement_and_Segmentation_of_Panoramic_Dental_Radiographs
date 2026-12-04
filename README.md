@@ -54,6 +54,3 @@ Dataset 1: run once per fold (`data/116_fold0` … `data/116_fold4`).
 | 4 | `stage3_predict_evaluate.py` (`STAGE2_MODEL_PATH` = trained fine model) | Final masks in `stage2_eval/full_preds/`; per-image and mean Dice, IoU, precision and recall in `stage2_eval/stage2_eval_metrics.json` |
 | 5 | `evaluate.py` (optional) | Copy `masks/`, `stage2_eval/full_preds/` and `pseudo_masks/` into `compare/masks/`, `compare/full_preds/` and `compare/pseudo_masks/`; per-image and pixel-pooled metrics in `compare/results/metrics/` |
 
-## Trained weights
-
-Download: `<link>`
